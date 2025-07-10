@@ -1,0 +1,177 @@
+@import url('https://cdnjs.cloudflare.com/ajax/libs/semantic-ui/2.5.0/semantic.min.css');
+
+
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+} */
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+.app{
+  padding:18vh 20px;
+  height:100vh;
+}
+
+.app {
+  padding: 2rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+table {
+  margin-top: 1rem;
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table thead th {
+  background-color: #f3f4f5;
+  text-align: left;
+  padding: 10px;
+}
+
+table tbody td {
+  padding: 10px;
+  border-bottom: 1px solid #e2e2e2;
+}
+
+.dark{
+  color:white;
+  background-color:black;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 2rem;
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+.app.light {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+.app.dark {
+  background-color: #1a1a1a;
+  color: #f0f0f0;
+}
+
+.ui.header {
+  font-size: 2rem;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #e0f7fa, #fff);
+}
+
+.app {
+  padding: 20px;
+  text-align: center;
+}
+
+.container {
+  background-color: #ffffffcc;
+  padding: 30px;
+  margin: 40px auto;
+  border-radius: 16px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  max-width: 600px;
+}
+
+input[type="text"] {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  width: 70%;
+  font-size: 16px;
+  margin-right: 10px;
+  transition: 0.3s ease;
+}
+
+input[type="text"]:focus {
+  border-color: #00acc1;
+  outline: none;
+  box-shadow: 0 0 5px #00acc1;
+}
+
+button {
+  padding: 12px 20px;
+  background-color: #00acc1;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s;
+}
+
+button:hover {
+  background-color: #008c9e;
+  transform: translateY(-2px);
+}
+
+.weather-summary {
+  font-size: 28px;
+  font-weight: 600;
+  color: #333;
+  margin-top: 20px;
+}
+
+.weather-table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+  font-size: 16px;
+}
+
+.weather-table th,
+.weather-table td {
+  padding: 12px;
+  border: 1px solid #ccc;
+}
+
+.weather-table th {
+  background-color: #e0f7fa;
+}
+
+.weather-table td {
+  background-color: #f9f9f9;
+}
